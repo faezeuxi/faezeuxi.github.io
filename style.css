@@ -1,0 +1,26 @@
+
+body {
+    background-color: #F5F2EB;
+    color: #304438;
+    font-family: Arial, sans-serif;
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 80px 24px;
+}
+
+h1 {
+    font-family: Georgia, serif;
+    font-size: 48px;
+    font-weight: normal;
+}
+
+h2 {
+    font-size: 24px;
+    font-weight: normal;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #626B62;
+}
